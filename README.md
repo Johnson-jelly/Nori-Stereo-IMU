@@ -65,11 +65,6 @@ imu_refresh_fps = 10
 - `transport = tcp` 保留旧版局域网直连，适用于板端禁止 SSH 转发且允许板卡访问 Windows 的可信专网。原始图像通过独立 TCP 明文传输。只有此模式使用 `windows_ip` 和 `tcp_port`。默认根据 SSH 出站地址选择 Windows 网卡，也可手动指定。请确保 9000 端口未占用且网络允许板卡回连。
 - `max_seconds = 300` 为本次流的最长秒数，可设为 1 到 86400，例如一小时填 3600。设置仅对当前会话生效。板端自动生成临时配置，保留原有 `rig.yaml` 和 `rig_long.yaml`。
 - SSH 主机指纹可在板卡可信终端用 `ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub` 核对。如使用其他密钥类型，请切换对应公钥文件。程序读取现有 OpenSSH 信任记录，首次确认的主机保存在用户目录 `.nori-camera/known_hosts`。如主机密钥变化，请先核实设备身份。
-
-## 板端要求
-
-已有 `~/nori_edge_v2` V2 发送端的板卡可直接使用。请在相机空闲时启动。应用会在采集前运行板端 doctor，检查 SDK、USB 速度和实际取帧。若失败，请确认相机为 DECXIN 1bcf:2d52，USB 速度为 5000M，当前用户可访问视频设备且无其他进程占用。
-
 全新板卡需要 Ubuntu 24.04 ARM64、Python 3.12、Bash、SSH、lsusb、V4L2 及对应权限。另需取得厂商 ARM64 SDK 10.00.06。在 EXE 旁新建 edge 文件夹并放入 `libNori_Xvision_Std.so`。仅当 `~/nori_edge_v2` 不存在且 SDK 校验正确时，会通过 SSH 使用随包附带的 V2.0.0-rc1 ARM64 离线安装包创建板端环境。遇到已有但不完整的目录会停止，避免覆盖。手动部署见 `_internal/docs/INSTALL_NANOPI.md`。厂商库不在 ZIP 中。
 
 协议、原始格式与许可见 `_internal/docs/` 和 `_internal/licenses/`。Windows 接收端版本 2.2.0，传输协议 NRT2，沿用配套 V2 发送端。
