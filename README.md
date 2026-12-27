@@ -1,4 +1,6 @@
-# Nori 双目相机与 IMU · Windows x64 v2.2.0
+# Nori-Stereo-IMU
+
+双目相机与 IMU · Windows x64 v2.2.0
 
 [下载 Windows x64 便携版](https://github.com/Johnson-jelly/Nori-Windows-x64-v2.2.0/releases/download/v2.2.0/Nori-Windows-x64-v2.2.0.zip) · [发布文件与 SHA-256 校验值](https://github.com/Johnson-jelly/Nori-Windows-x64-v2.2.0/releases/tag/v2.2.0) · [从源码构建](BUILD.md)
 
