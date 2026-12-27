@@ -1,0 +1,9 @@
+{
+  "version": "2.2.0",
+  "platform": "Windows x64",
+  "protocol_version": 2,
+  "python": "3.12.10",
+  "edge_package": "2.0.0-rc1",
+  "vendor_sdk_redistributed": false,
+  "date": "2026-12-27"
+}

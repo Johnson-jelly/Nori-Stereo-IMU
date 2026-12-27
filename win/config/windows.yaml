@@ -1,0 +1,30 @@
+camera:
+  vid: 1bcf
+  pid: 2d52
+  sdk_mode_index: 2
+  device: 0
+nanopi:
+  ssh_host: 10.42.0.153
+  ssh_user: pi
+  ssh_port: 22
+  ssh_control: ''
+  prefix: /home/pi/nori_edge_v2
+network:
+  host_bind_ip: 10.42.0.1
+  host_advertise_ip: 10.42.0.1
+  expected_peer_ip: 10.42.0.153
+  tcp_port: 9000
+  timeout: 15
+preview:
+  fps: 30
+stream:
+  max_seconds: 300
+  queue_frames: 32
+recording:
+  enabled_on_start: false
+  root: ./recordings
+  min_free_bytes: 2147483648
+sdk:
+  path: ./lib/libNori_Xvision_Std.so
+  version: 10.00.06
+  sha256: ''

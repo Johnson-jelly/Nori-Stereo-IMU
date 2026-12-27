@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+logs/
+recordings/
+*.log
+*.pem
+*.key
+known_hosts
+libNori_Xvision_Std.so
